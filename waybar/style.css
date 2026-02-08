@@ -1,0 +1,45 @@
+@import "theme/matugen-waybar.css";
+
+* {
+	min-height: 0px;	
+}
+
+window#waybar {
+    background-color: @surface_container;
+    color: white;
+	border-width: 2px;
+	border-style: solid;
+	border-image:linear-gradient(45deg, @primary, @secondary);
+	border-image-slice: 1;
+}
+
+#workspaces button {
+    all: unset;
+    min-width: 40px;
+	background-color: @secondary_container;
+    color: @secondary;
+    transition: all 0.3s ease;
+	margin: 9 3px;
+	border-radius: 8px
+}
+
+#workspaces button:hover {
+    background-color: @on_secondary_container;
+	color: @on_secondary;
+    border-radius: 4px;
+}
+
+#workspaces button.active {
+    background-color: @primary_container;
+    color: @primary;
+    border-radius: 4px;
+}
+
+#workspaces button.active:hover {
+	background-color: @on_primary_container;
+	color: @on_primary;
+}
+
+window#waybar .modules-center .format {
+	color: @primary;
+}

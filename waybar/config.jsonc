@@ -1,0 +1,33 @@
+{
+	"height": 34,
+	"margin-bottom": 0,
+	"margin-top": 6,
+	"margin-left": 6,
+	"margin-right": 6,
+	"modules-center": [
+		"hyprland/workspaces"
+	],
+	"modules-right": [
+		"clock"
+	],
+	"hyprland/workspaces": {
+		"format": "[ {icon} ]",
+		"on-click": "activate",
+		"format-icons": {
+			"1": "󰻝",
+			"2": "",
+			"3": "",
+			"4": "󰶵",
+			"active": "󱗀"
+		},
+		"persistant-workspaces": {
+			"*": 4
+		}
+	},
+
+	"clock": {
+		"interval": 60,
+		"format": "{:%H:%M}",
+		"max-length": 100
+	}
+}

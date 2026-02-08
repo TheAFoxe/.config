@@ -1,0 +1,31 @@
+configuration {
+  modes: [ combi ];
+}
+
+@import "~/.config/rofi/themes/wallust-rofi.rasi"
+
+
+element {
+  orientation: horizontal;
+  children: [ element-icon, element-text ];
+  spacing: 9px;
+}
+
+element-icon {
+  size: 1.5em;
+}
+
+entry, element-text {
+}
+
+element-text {
+  vertical-align: 0.5;
+}
+
+
+
+
+
+
+
+
