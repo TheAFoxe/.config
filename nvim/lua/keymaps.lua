@@ -17,3 +17,4 @@ keymap.set('n', '<Right>', '<Nop>')
 keymap.set('n', '<C-y>', '"+y')
 keymap.set('v', '<C-y>', '"+y')
 
+keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
